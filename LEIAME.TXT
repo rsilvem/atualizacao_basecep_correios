@@ -1,0 +1,17 @@
+DNE versão 24062 Atualizada até 24/06/2024.
+
+COMUNICADO IMPORTANTE
+--------------------------------------------
+Ler arquivos:
+
+	A_COMUNICADO 1 - Uso dos arquivos.doc
+	
+	A_COMUNICADO 4 - Informação sobre atualizações_24062.docx
+
+        Leiautes_delimitador.doc - basico\delimitado\
+
+        Leiautes_delimitador.doc - master\delimitado\
+
+        Leiautes_fixo.doc - master\fixo\
+
+        Leiautes_fixo.doc - basico\fixo\

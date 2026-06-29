@@ -1,0 +1,21 @@
+ cep_new | abreviacao_localidade  | tabela | engine		deixar vazia
+ cep_new | bairro                 | tabela | engine		*
+ cep_new | bairro_faixa           | tabela | engine		*
+ cep_new | caixa_postal           | tabela | engine		*
+ cep_new | caixa_postal_faixa     | tabela | engine		*
+ cep_new | caixa_postal_unid_oper | tabela | engine		*
+ cep_new | cep_alterado           | tabela | engine		deixar vazia
+ cep_new | conf_plugin_407        | tabela | engine		*
+ cep_new | endereco               | tabela | engine		*
+ cep_new | endereco_bairro        | tabela | engine		*
+ cep_new | endereco_numero        | tabela | engine		*
+ cep_new | estado                 | tabela | engine		*
+ cep_new | gde_usu_unid_oper      | tabela | engine		*
+ cep_new | localidade             | tabela | engine		*
+ cep_new | localidade_faixa       | tabela | engine		*
+ cep_new | origem                 | tabela | engine		*
+ cep_new | tipo_logradouro        | tabela | engine		*
+ cep_new | titulo_logradouro      | tabela | engine		*
+ 
+ 
+ 

@@ -1,0 +1,31 @@
+Rodar na 3.20:
+
+1) Atualização Correios:
+
+- Colocar a nova base completa no repositório pasta jobs/atualizacao_basecep_correios/
+- Criar o schema cep_new sem dados;
+- Gerar os arquivos de saida com script JobGeraAtualizacaoCorreios.kjb ;
+- Proceder o copy diretamente nas tabelas da base; EX: \copy cep_new.endereco from endereco.csv delimiter ';'
+- OBS: as tabelas variacao_* do schema dicionario não precisam ser atualizadas;
+- Arquivos de faixa não precisam passar pelo script, apenas realizar o copy direto, delimiter @:
+	bairro_faixa -> LOG_FAIXA_BAIRRO.TXT
+	caixa_postal_faixa -> LOG_FAIXA_CPC.TXT
+	endereco_numero -> LOG_NUM_SEC.TXT
+	localidade_faixa -> LOG_FAIXA_LOCALIDADE.TXT (adequar o arquivo)
+	caixa_postal_unid_oper -> LOG_FAIXA_UOP
+	estado -> LOG_FAIXA_UF.TXT (verificar se houve alteração, se não, mantem a antiga)
+- Outras tabelas:
+	tipo_logradouro e titulo_logradouro - manter os dados da versão antiga (rodar antes da tabela endereço)
+	origem e conf_plugin_407 - manter os dados da versão antiga (rodar antes da tabela endereço)
+	abraviacao_localidade - deixar vazia
+	cep_alterado - deixar vazia
+- Executar scritps: atualiza_geocodes.sql e setval.sql
+
+2) Atualização registros de cep cidade:
+
+- Gerar os arquivos de saida com script JobCepCidade.kjb;
+- Proceder o copy diretamente nas tabelas da base: endereco, bairro, endereco_bairro
+- OBS: para os copy de cep cidade passar null as: EX: \copy cep_new.endereco from endereco.csv delimiter ';' null ''
+- Executar scritps: atualiza_geocodes.sql e setval.sql
+
+3) Liberar para DBA fazer a alteração de cep_new para cep e incluir nos demais bancos e no slony;
